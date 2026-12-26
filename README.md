@@ -97,9 +97,9 @@ Access a range of materials of machine learning ranging from videos, courses, bo
 
 Get access to different ranges of learning resources from videos, courses, tools to books in order to increase your productivity as a technical writer.
 
-- [**Beginners Level**](./TechnicalWriting/TechnicalWriting.md/#-beginners-level)
-- [**Intermediate Level**](./TechnicalWriting/TechnicalWriting.md/#-intermediate-level)
-- [**Advanced Level**](./TechnicalWriting/TechnicalWriting.md/#-advanced-level)
+- [**Beginners Level**](./TechnicalWriting/TechicalWriting.md#-beginners-level)
+- [**Intermediate Level**](./TechnicalWriting/TechicalWriting.md#-intermediate-level)
+- [**Advanced Level**](./TechnicalWriting/TechicalWriting.md#-advanced-level)
 
 
 ---
